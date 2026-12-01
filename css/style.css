@@ -1,0 +1,146 @@
+/* ==========================================================
+   Winter Showcase: style.css
+   Review of Unit 5 Blocks 1–2, plus your first Flexbox and Grid.
+   Follow the slides. Write each rule under its task comment.
+   ========================================================== */
+
+/* ---------- Provided styles: do not change these ---------- */
+
+body {
+  font-family: Calibri, Arial, sans-serif;
+  color: #1F3864;
+  background-color: #F4F7FD;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: Cambria, Georgia, serif;
+}
+
+main > section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 8px 24px 32px;
+}
+
+.site-header {
+  background-color: #1F3864;
+}
+
+.logo {
+  font-family: Cambria, Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.main-nav a {
+  color: #CADCFC;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card {
+  background-color: #FFFFFF;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.maker {
+  font-style: italic;
+  color: #4A5F8C;
+}
+
+.badge {
+  background-color: #1F3864;
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 0.8rem;
+  padding: 4px 12px;
+  border: 2px solid #FFFFFF;
+}
+
+.tile {
+  background-color: #FFFFFF;
+  border: 2px solid #1F3864;
+}
+
+.tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tile figcaption {
+  text-align: center;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.schedule-box {
+  background-color: #FFFFFF;
+  border: 3px solid #1F3864;
+}
+
+.site-footer {
+  background-color: #1E2761;
+  color: #CADCFC;
+  text-align: center;
+  padding: 24px;
+}
+
+
+/* ==========================================================
+   PART 1: REVIEW (Blocks 1 and 2)
+   ========================================================== */
+
+/* R1: Reset and page edges */
+
+
+/* R2: Project cards (box model) */
+
+
+/* R3: Scrolling schedule (overflow) */
+
+
+/* R4: Floated poster (float) */
+
+
+/* R5: Winner badge (position) */
+
+
+/* R6: Sticky header (position) */
+
+
+/* ==========================================================
+   PART 2: FLEXBOX
+   ========================================================== */
+
+/* F1: Header layout */
+
+
+/* F2: Nav links */
+
+
+/* F3: Card row */
+
+
+/* ==========================================================
+   PART 3: GRID
+   ========================================================== */
+
+/* G1: Gallery grid */
+
+
+/* ==========================================================
+   STRETCH (only after everything above is done and pushed)
+   ========================================================== */
+
+/* S1: Responsive gallery */
+
+
+/* S2: Growing cards */
+

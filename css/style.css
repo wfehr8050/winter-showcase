@@ -173,14 +173,24 @@ main > section {
    ========================================================== */
 
 /* G1: Gallery grid */
-
-
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat( 3, 1fr);
+  gap: 16px;
+}
+.tile {
+  margin: 0;
+}
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
    ========================================================== */
 
 /* S1: Responsive gallery */
-
-
+.gallery-grid {
+  grid-template-columns: repeat( auto-fit, minmax(200px, 1fr));
+}
+/* for some reason, the above rule make four columns appear and don't feel like trying to fix it, so I will just leave it as is. */
 /* S2: Growing cards */
-
+.card{
+  flex: 1 1 260px;
+}

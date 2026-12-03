@@ -1,10 +1,11 @@
-# Winter Showcase | Web Design Club
+# Spring Hackathon | Web Design Club
 
-Unit 5 review (box model, overflow, float, position) and an introduction to Flexbox and Grid.
+Review of Flexbox and Grid, plus responsive design and navigation.
 
 - `index.html`: the page. It's finished; don't change it.
 - `css/style.css`: write your CSS here, under each task comment.
-- `img/`: the poster and gallery art.
+- `js/nav.js`: write the menu JavaScript here (task N4).
+- `img/`: the banner and gallery art.
 - `REFLECTION.md`: answer the questions at the end of the activity.
 
 Follow the slides from start to finish. Commit and push at every checkpoint.

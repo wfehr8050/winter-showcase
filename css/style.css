@@ -1,12 +1,19 @@
 /* ==========================================================
-   Winter Showcase: style.css
-   Review of Unit 5 Blocks 1–2, plus your first Flexbox and Grid.
+   Spring Hackathon: style.css
+   Review: Flexbox or Grid?  New: responsive design and navigation.
    Follow the slides. Write each rule under its task comment.
    ========================================================== */
 
 /* ---------- Provided styles: do not change these ---------- */
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
+  margin: 0;
   font-family: Calibri, Arial, sans-serif;
   color: #1F3864;
   background-color: #F4F7FD;
@@ -20,7 +27,7 @@ h1, h2, h3 {
 main > section {
   max-width: 960px;
   margin: 0 auto;
-  padding: 8px 24px 32px;
+  padding: 8px 16px 32px;
 }
 
 .site-header {
@@ -29,41 +36,102 @@ main > section {
 
 .logo {
   font-family: Cambria, Georgia, serif;
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   font-weight: bold;
   color: #FFFFFF;
   text-decoration: none;
+}
+
+.nav-toggle {
+  font: inherit;
+  font-weight: bold;
+  color: #1F3864;
+  background-color: #CADCFC;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
 }
 
 .main-nav a {
-  color: #CADCFC;
+  color: #FFFFFF;
   font-weight: bold;
   text-decoration: none;
 }
 
-.card {
-  background-color: #FFFFFF;
+.hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 0;
 }
 
-.card h3 {
-  margin-top: 0;
-}
-
-.maker {
-  font-style: italic;
+.hero-date {
+  font-weight: bold;
   color: #4A5F8C;
 }
 
-.badge {
+.banner {
+  display: block;
+  margin: 16px 0;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 2px solid #1F3864;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn-primary {
   background-color: #1F3864;
   color: #FFFFFF;
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: #1F3864;
+}
+
+.track {
+  background-color: #FFFFFF;
+  border: 3px solid #1F3864;
+  padding: 20px;
+}
+
+.track h3 {
+  margin-top: 0;
+}
+
+.schedule-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: #FFFFFF;
+  border: 3px solid #1F3864;
+}
+
+.schedule-list li {
+  padding: 12px 16px;
+  border-bottom: 1px solid #CADCFC;
+}
+
+.schedule-list li:last-child {
+  border-bottom: 0;
+}
+
+.time {
   font-weight: bold;
-  font-size: 0.8rem;
-  padding: 4px 12px;
-  border: 2px solid #FFFFFF;
 }
 
 .tile {
+  margin: 0;
   background-color: #FFFFFF;
   border: 2px solid #1F3864;
 }
@@ -80,9 +148,15 @@ main > section {
   padding: 8px;
 }
 
-.schedule-box {
+.register {
+  text-align: center;
+}
+
+.sponsor {
   background-color: #FFFFFF;
-  border: 3px solid #1F3864;
+  border: 2px dashed #4A5F8C;
+  padding: 10px 16px;
+  font-weight: bold;
 }
 
 .site-footer {
@@ -94,103 +168,57 @@ main > section {
 
 
 /* ==========================================================
-   PART 1: REVIEW (Blocks 1 and 2)
+   PART 1: FLEXBOX OR GRID? (review)
+   Write your choice in each comment, then build it.
    ========================================================== */
 
-/* R1: Reset and page edges */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+/* L1: Track cards              My choice: ________ */
 
-/* R2: Project cards (box model) */
-.card {
-  width:280px;
-  padding:20px;
-  border: 3px solid #1F3864;
-}
 
-/* R3: Scrolling schedule (overflow) */
-.schedule-box {
-  overflow: auto;
-  height: 200px;
-  padding: 0px 20px;
-}
+/* L2: Schedule rows            My choice: ________ */
 
-/* R4: Floated poster (float) */
 
-.about .poster {
-  float: right;
-  margin-left: 24px;
-  margin-bottom: 16px;
-}
-/* R5: Winner badge (position) */
-.card {
-  position: relative;
-}
-.badge {
-  position: absolute;
-  top: -12px;
-  right: -12px;
-}
+/* L3: Past winners gallery     My choice: ________ */
 
-/* R6: Sticky header (position) */
 
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-}
-/* ==========================================================
-   PART 2: FLEXBOX
-   ========================================================== */
+/* L4: Sponsor row              My choice: ________ */
 
-/* F1: Header layout */
-.site-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px 24px;
-}
-
-/* F2: Nav links */
-.main-nav {
-  display: flex;
-  gap: 24px;
-}
-
-/* F3: Card row */
-.card-row {
-  display: flex;
-  gap: 24px;
-  flex-wrap: wrap;
-  justify-content: center;
-}
 
 /* ==========================================================
-   PART 3: GRID
+   PART 2: RESPONSIVE DESIGN
    ========================================================== */
 
-/* G1: Gallery grid */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat( 3, 1fr);
-  gap: 16px;
-}
-.tile {
-  margin: 0;
-}
+/* M1: Flexible images */
+
+
+/* M2: Track cards, mobile-first */
+
+
+/* M3: Gallery, mobile-first */
+
+
+/* ==========================================================
+   PART 3: NAVIGATION
+   ========================================================== */
+
+/* N1: Header bar */
+
+
+/* N2: Menu links */
+
+
+/* N3: Current page */
+
+
+/* N4: Hide the menu until it's opened (JavaScript goes in js/nav.js) */
+
+
+/* N5: Desktop navigation */
+
+
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
    ========================================================== */
 
-/* S1: Responsive gallery */
-.gallery-grid {
-  grid-template-columns: repeat( auto-fit, minmax(200px, 1fr));
-}
-/* for some reason, the above rule make four columns appear and don't feel like trying to fix it, so I will just leave it as is. */
-/* S2: Growing cards */
-.card{
-  flex: 1 1 260px;
-}
+/* S1: Sticky header */
+
